@@ -12,7 +12,9 @@ mechanism by which a temporally projected residual $\Sigma_n^\tau := \mathcal{P}
 ## Main Result
 
 Under the quadratic Born-Infeld mobility budget $dI_\tau^2 + dI_{\mathrm{space}}^2 = c_{\mathrm{BI}}^2\,dn^2$,
-a hypothesis of the note expressing the capacity bound [A-cap], and the convergence lemma (Lemma 1),
+a hypothesis of the note motivated by the capacity bound [A-cap] of the Born-Infeld paper, not derived from it
+(that paper leaves the passage open; $c_{\mathrm{BI}}$ is taken equal to the [A-cap] bound), and the convergence
+lemma (Lemma 1),
 
 $$\eta_n^\tau := \frac{B_n}{\Sigma_n^\tau} \longrightarrow \beta\gamma, \qquad
 \Phi\!\left(\eta_n^\tau\right) = \frac{1}{\sqrt{1+(\eta_n^\tau)^2}}
