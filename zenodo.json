@@ -2,7 +2,7 @@
   "bib_key": "Beau2026n",
   "web_url": "https://cosmochrony.org/science/lc/lorentz-capacity/",
   "main_tex": "tex/lorentz-capacity.tex",
-  "notes": "Version 1.5 states the status of the quadratic Born-Infeld mobility budget: it is a hypothesis of this note, motivated by the capacity axiom [A-cap] of the Born-Infeld paper, and the hypothesis includes taking the constant c_BI equal to the bound of [A-cap]. It is not a result of that paper: [A-cap] is a per-node inequality on the relaxation rate, and the passage from it to a budget on capacity increments per depth step is not derived and is left open there. Results, theorem and equation numbers are unchanged.",
+  "notes": "Version 1.6 corrects two attributions, in agreement with TempProj and LC-O1. The quadratic normalization in which the continuum components are read is the Born-Infeld mobility budget, a hypothesis of this note and a Euclidean constraint on the capacity flow; it is not supplied by the Lorentzian signature, as the note previously said. The temporal projection uses only the decoupled temporal block of the supplied co-metric, not its coefficient values; the signature enters only the kinematic reading. No result of the note changes.",
   "zenodo_id": 20299014,
   "doi": "10.5281/zenodo.20299014"
 }

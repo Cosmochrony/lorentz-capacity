@@ -69,6 +69,14 @@ The Weil factorization and the linear filling law are proved. The Lorentz-factor
 the quadratic budget hypothesis and on the convergence lemma, which TempProj establishes under its own
 hypotheses. Its kinematic reading is conditional on [H-cone].
 
+## Changes in version 1.6
+
+The quadratic normalization is the Born–Infeld mobility budget, a hypothesis of this note and a Euclidean
+constraint on the capacity flow (LC-O1); it is not supplied by the Lorentzian signature. The temporal projection
+uses only the decoupled temporal block of the supplied co-metric; the signature enters only the kinematic
+reading (TempProj). The note previously attributed the normalization to the Lorentzian structure and said that
+the projection depends on the signature.
+
 ## Repository Contents
 
 ```
